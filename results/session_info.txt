@@ -1,0 +1,49 @@
+R version 4.6.1 (2026-06-24)
+Platform: aarch64-apple-darwin23
+Running under: macOS Sequoia 15.7.4
+
+Matrix products: default
+BLAS:   /System/Library/Frameworks/Accelerate.framework/Versions/A/Frameworks/vecLib.framework/Versions/A/libBLAS.dylib 
+LAPACK: /Library/Frameworks/R.framework/Versions/4.6/Resources/lib/libRlapack.dylib;  LAPACK version 3.12.1
+
+locale:
+[1] en_US.UTF-8/en_US.UTF-8/en_US.UTF-8/C/en_US.UTF-8/en_US.UTF-8
+
+time zone: America/New_York
+tzcode source: internal
+
+attached base packages:
+[1] stats4    stats     graphics  grDevices utils     datasets  methods   base     
+
+other attached packages:
+ [1] GEOquery_2.80.0             org.Hs.eg.db_3.23.1         AnnotationDbi_1.74.0        clusterProfiler_4.20.0      pheatmap_1.0.13            
+ [6] DESeq2_1.52.0               SummarizedExperiment_1.42.0 Biobase_2.72.0              MatrixGenerics_1.24.0       matrixStats_1.5.0          
+[11] GenomicRanges_1.64.0        Seqinfo_1.2.0               IRanges_2.46.0              S4Vectors_0.50.3            BiocGenerics_0.58.1        
+[16] generics_0.1.4              lubridate_1.9.5             forcats_1.0.1               stringr_1.6.0               dplyr_1.2.1                
+[21] purrr_1.2.2                 readr_2.2.0                 tidyr_1.3.2                 tibble_3.3.1                ggplot2_4.0.3              
+[26] tidyverse_2.0.0            
+
+loaded via a namespace (and not attached):
+  [1] RColorBrewer_1.1-3      rstudioapi_0.19.0       jsonlite_2.0.0          tidydr_0.0.6            magrittr_2.0.5         
+  [6] ggtangle_0.1.3          farver_2.1.2            fs_2.1.0                ragg_1.5.2              vctrs_0.7.3            
+ [11] memoise_2.0.1           ggtree_4.2.0            htmltools_0.5.9         S4Arrays_1.12.1         curl_8.0.0             
+ [16] SparseArray_1.12.3      gridGraphics_0.5-1      htmlwidgets_1.6.4       plyr_1.8.9              httr2_1.3.0            
+ [21] cachem_1.1.0            igraph_2.3.3            lifecycle_1.0.5         pkgconfig_2.0.3         gson_0.2.1             
+ [26] Matrix_1.7-6            R6_2.6.1                fastmap_1.2.0           digest_0.6.39           aplot_0.3.2            
+ [31] enrichplot_1.32.0       ggnewscale_0.5.2        patchwork_1.3.2         aisdk_1.4.12            textshaping_1.1.0      
+ [36] RSQLite_3.53.3          labeling_0.4.3          timechange_0.4.0        httr_1.4.9              polyclip_1.10-7        
+ [41] abind_1.4-8             compiler_4.6.1          bit64_4.8.6             fontquiver_0.2.1        withr_3.0.3            
+ [46] S7_1.0.1                BiocParallel_1.46.0     DBI_1.3.0               R.utils_2.13.0          ggforce_0.5.0          
+ [51] MASS_7.3-66             rappdirs_0.3.4          DelayedArray_0.38.2     tools_4.6.1             otel_0.2.0             
+ [56] ape_5.8-1               scatterpie_0.2.6        rentrez_1.2.4           R.oo_1.27.1             glue_1.8.1             
+ [61] callr_3.8.0             nlme_3.1-171            GOSemSim_2.38.3         grid_4.6.1              cluster_2.1.8.3        
+ [66] reshape2_1.4.5          gtable_0.3.6            tzdb_0.5.0              R.methodsS3_1.8.2       data.table_1.18.6.1    
+ [71] hms_1.1.4               xml2_1.6.0              XVector_0.52.0          ggrepel_0.9.8           pillar_1.11.1          
+ [76] limma_3.68.5            yulab.utils_0.2.5       splines_4.6.1           tweenr_2.0.3            treeio_1.36.1          
+ [81] lattice_0.23-1          bit_4.6.0               tidyselect_1.2.1        fontLiberation_0.1.0    GO.db_3.23.1           
+ [86] locfit_1.5-9.12         Biostrings_2.80.2       fontBitstreamVera_0.1.1 statmod_1.5.2           stringi_1.8.9          
+ [91] lazyeval_0.2.3          ggfun_0.2.1             yaml_2.3.12             codetools_0.2-20        qvalue_2.44.0          
+ [96] gdtools_0.5.1           ggplotify_0.1.3         cli_3.6.6               systemfonts_1.3.5       processx_3.9.0         
+[101] Rcpp_1.1.2              png_0.1-9               XML_3.99-0.25           parallel_4.6.1          blob_1.3.0             
+[106] DOSE_4.6.0              tidytree_0.4.8          ggiraph_0.9.6           enrichit_0.2.5          scales_1.4.0           
+[111] crayon_1.5.3            rlang_1.3.0             KEGGREST_1.52.2        
